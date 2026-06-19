@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Mania</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body style="background-color: antiquewhite">
+    <!-- nav bar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="#"
+          ><img
+            width="50px"
+            src="https://png.pngtree.com/png-clipart/20241119/original/pngtree-cheesy-cartoon-pizza-slice-clipart-for-kids-png-image_17265201.png"
+            alt=" pizza"
+          />PIZZA MANIA</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#pizzaBanner"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#ourMenu">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#bestSellers">Best Sellers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contactUs">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link border rounded-pill bg-danger text-light"
+                href="#ourMenu"
+                >Order Now</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- banner section -->
+    <div
+      id="pizzaBanner"
+      class="pizza d-flex flex-row mb-2 justify-content-around p-5 text-white"
+      style="
+        background-image: url(&quot;https://cdn.pixabay.com/photo/2024/04/18/10/41/ai-generated-8704060_1280.jpg&quot;);
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <div class="p-6">
+        <p class="text-warning fw-bold fs-3">Welcome to Pizza Mania</p>
+        <h1 class="fs-1 fw-bolder">
+          Hot, Fresh & <br />
+          <span class="text-warning">Cheesy</span> Pizzas <br />
+          Delivered To <br />
+          Your Door
+        </h1>
+        <p class="fs-5">
+          Hand-tossed dough, rich tomato sauce, and the <br />
+          finest mozzarella — baked to perfection in our <br />
+          wood-fired oven. Taste the tradition in every bite.
+        </p>
+        <div class="d-flex flex-row mb-2 justify-content-start">
+          <div class="p-6">
+            <a
+              class="nav-link border border-2 rounded-pill p-2 bg-danger"
+              href="#ourMenu"
+              >View Menu</a
+            >
+          </div>
+          <div class="p-6">
+            <p class="contactUs border border-2 rounded-pill ms-5 p-2">
+              Contact Us
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="p-6"></div>
+    </div>
+    <!-- Menu -->
+    <div id="ourMenu">
+      <h2 class="text-center text-danger">Our Menu</h2>
+      <h1 class="text-center fw-bolder fs-2 fs-md-1">
+        Choose Your Favourite Pizza
+      </h1>
+
+      <div class="container text-center">
+        <div class="bg-danger">
+          <h1 class="text-center text-light">Non-Veg</h1>
+        </div>
+        <div class="row mt-2 g-3">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://www.chefadora.com/_next/image?url=https:%2F%2Fchefadora.b-cdn.net%2Fmedium_1000529681_7684043161.jpg&w=750&q=75"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Tandoori Chicken Pizza</h5>
+                <p class="card-text">
+                  Spicy tandoori-marinated chicken with smoky flavor
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$15</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://cdn.grofers.com/assets/search/usecase/banner/chicken_cheese_pizza_01.png"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Chicken Cheese Pizza</h5>
+                <p class="card-text">
+                   Loaded with chicken chunks and melted cheese
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$25</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://static.vecteezy.com/system/resources/previews/008/475/289/non_2x/pizza-with-minced-meat-photo.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Mince Meat Pizza</h5>
+                <p class="card-text">
+                   Topped with seasoned ground meat (keema)
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$20</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://www.thecandidcooks.com/wp-content/uploads/2022/07/california-veggie-pizza-feature.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">California Pizza</h5>
+                <p class="card-text">
+                  Loaded with fresh veggies, fruits, and creative toppings
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$18</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-success mt-5">
+          <h1 class="text-center text-light">Veg</h1>
+        </div>
+        <div class="row mt-2 g-3">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://flyingpizzaorders.com/wp-content/uploads/2025/05/image-2.png"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Paneer Tikka Pizza</h5>
+                <p class="card-text">
+                   Spiced grilled paneer cubes with Indian flavors
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$10</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://oakandrowan.com/wp-content/uploads/2022/10/Onions.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Onion Pizza</h5>
+                <p class="card-text">
+                 Simple pizza topped with sliced onions
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$12</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://recipes.net/wp-content/uploads/2023/07/pizza-margherita-classic-italian-pizza-topped-with-fresh-tomatoes-mozzarella-cheese-and-basil_38a035581b3d5a197bd03ec8a67a2ca2.jpeg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Tomato Pizza</h5>
+                <p class="card-text">
+                  Classic pizza with fresh tomato slices and herbs
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$12</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card mx-auto" style="max-width: 18rem">
+              <img
+                style="height: 250px; object-fit: cover"
+                src="https://static.vecteezy.com/system/resources/previews/047/734/497/large_2x/enjoy-the-delicious-flavors-of-a-vegetarian-pizza-with-fresh-tomatoes-onions-and-green-peas-on-a-crispy-crust-from-a-nearby-pizzeria-add-basil-herbs-parsley-and-spices-for-an-extra-kick-photo.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Veg Masala Pizza</h5>
+                <p class="card-text">
+                  Mixed vegetables with Indian spice blend
+                </p>
+                <div
+                  class="d-flex flex-row justify-content-evenly align-items-baseline"
+                >
+                  <p>$15</p>
+                  <a href="#" class="btn btn-warning">Add</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- most ordered -->
+    <div id="bestSellers" class="mt-5 py-4">
+      <p class="text-center text-warning fs-3">Customer Favourites</p>
+      <h1 class="text-center text-light fs-2 fs-md-1">Most Ordered Pizzas</h1>
+      <div class="container">
+        <div class="row justify-content-evenly g-3">
+          <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+            <div
+              class="card text-light"
+              style="
+                width: 100%;
+                max-width: 18rem;
+                background-color: rgb(64, 37, 3);
+              "
+            >
+              <div class="card-body">
+                <h5 class="card-title text-center">Chiken Cheese Pizza</h5>
+                <p class="card-text text-center">
+                  Loaded with chicken chunks and melted cheese
+                </p>
+                <p class="text-center">$25</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+            <div
+              class="card text-light"
+              style="
+                width: 100%;
+                max-width: 18rem;
+                background-color: rgb(64, 37, 3);
+              "
+            >
+              <div class="card-body">
+                <h5 class="card-title text-center">California Pizza</h5>
+                <p class="card-text text-center">
+                   Loaded with fresh veggies, fruits, and creative toppings
+                </p>
+                <p class="text-center">$18</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- contact us -->
+    <h1 class="text-center text-danger mt-4">Get In Touch</h1>
+    <div
+      id="contactUs"
+      class="container d-flex flex-column flex-lg-row mb-3 justify-content-between gap-4"
+    >
+      <div class="p-2 mt-5 text-center text-lg-start">
+        <div>
+          <h3>Contact Us</h3>
+          <p class="mt-3">+91 62177267</p>
+          <p class="mt-1">pizzamania@gmail.com</p>
+          <div class="d-flex justify-content-center justify-content-lg-start">
+            <section><i class="fa-brands fa-instagram"></i></section>
+            <section class="ms-2">
+              <i class="fa-brands fa-facebook"></i>
+            </section>
+            <section class="ms-2">
+              <i class="fa-brands fa-x-twitter"></i>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <form class="w-100" style="max-width: 500px">
+        <div class="d-flex flex-column flex-md-row mb-3 mt-5 gap-2">
+          <div class="mb-3 flex-fill">
+            <label for="exampleInputEmail1" class="form-label">Your Name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="exampleInputEmail1"
+              aria-describedby="emailHelp"
+            />
+          </div>
+          <div class="mb-3 flex-fill">
+            <label for="exampleInputEmail2" class="form-label"
+              >Email address</label
+            >
+            <input
+              type="email"
+              class="form-control"
+              id="exampleInputEmail2"
+              aria-describedby="emailHelp"
+            />
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="exampleInputPassword1"
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="exampleFormControlTextarea1" class="form-label"
+            >Message</label
+          >
+          <textarea
+            class="form-control"
+            id="exampleFormControlTextarea1"
+            rows="3"
+          ></textarea>
+        </div>
+        <button type="submit" class="btn btn-danger w-100 w-md-auto">
+          Send Message
+        </button>
+      </form>
+    </div>
+    <!-- footer -->
+    <section class="text-center bg-dark text-light p-2">
+      &copy;Pizza Mania. All Rights Reserved
+    </section>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+</html>

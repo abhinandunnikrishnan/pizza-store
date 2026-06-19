@@ -1,0 +1,17 @@
+.pizza{
+    background-attachment: fixed;
+}
+
+.contactUs:hover{
+    background-color: rgb(225, 163, 7);
+    cursor: pointer;
+}
+.card{
+    transition: 0.5s;
+}
+.card:hover{
+    transform: translateY(-20px);
+}
+#bestSellers{
+    background-color: rgb(55, 0, 0);
+}
